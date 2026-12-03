@@ -1,0 +1,15 @@
+# cp .env.example .env, fill it in, then: docker compose up -d
+# The port is open only on this machine. Put an HTTPS proxy in front of it.
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATABASE_URL: file:/data/pathways.db
+    ports:
+      - '127.0.0.1:3100:3100'
+    volumes:
+      - pathways-data:/data
+volumes:
+  pathways-data:

@@ -1,0 +1,9 @@
+.git
+.github
+.data
+.next
+node_modules
+video-src
+*.log
+.env*
+!.env.example

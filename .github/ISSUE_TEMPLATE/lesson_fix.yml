@@ -1,0 +1,14 @@
+name: Lesson or quiz mistake
+description: A course says something wrong or out of date
+labels: [content]
+body:
+  - type: input
+    attributes:
+      label: Course and lesson
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What is wrong, and what is right? Add a link that shows it.
+    validations:
+      required: true

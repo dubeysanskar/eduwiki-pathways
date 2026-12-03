@@ -2,6 +2,7 @@
 
 **Learn Wikimedia skills with short videos, games and mentors.**
 
+[![CI](https://github.com/dubeysanskar/eduwiki-pathways/actions/workflows/ci.yml/badge.svg)](https://github.com/dubeysanskar/eduwiki-pathways/actions/workflows/ci.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-3366cc.svg)](LICENSE)
 
 EduWiki Pathways collects community videos into step by step courses on Wikipedia, Commons, Wikidata, teaching and code. Anyone can watch without an account. People who sign in with their Wikimedia account can save progress, take quizzes and earn certificates that anyone can check.
@@ -49,6 +50,12 @@ The narrated films are not in this repository yet. Without them those lessons sh
 2. Set the values from `.env.example` on your host. Keep secrets out of Git.
 3. Use a hosted libSQL database, or a local file on a disk that is kept.
 4. Run `npm run seed && npm run build && npm start`.
+
+### Docker
+Copy `.env.example` to `.env`, fill it in, and run `docker compose up -d`. Put an HTTPS proxy in front of it. `/api/health` shows whether the site is up.
+
+### Toolforge
+The `Procfile` starts the site on the Toolforge Build Service. This has not been tried yet. Ask Toolforge first whether YouTube and an outside database are allowed.
 
 ## Help out
 Read [CONTRIBUTING.md](CONTRIBUTING.md). Report security problems as described in [SECURITY.md](SECURITY.md). The [plan](docs/PLAN.md) lists what comes next.

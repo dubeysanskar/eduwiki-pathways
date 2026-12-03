@@ -10,6 +10,7 @@ Thank you for helping! Code, courses, quiz checks, translations and bug reports 
 Before you open a pull request:
 
 ```bash
+npm run lint
 npm test
 npm run build
 ```

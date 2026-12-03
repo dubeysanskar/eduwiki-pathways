@@ -1,0 +1,23 @@
+name: Bug report
+description: Something does not work
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: Steps
+      description: How can we see the problem? Do not post passwords or private details.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What happens?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What should happen?
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Browser and device
