@@ -12,7 +12,7 @@ This is a volunteer project. It is not run by the Wikimedia Foundation.
 ## What it does
 
 **For learners**
-- 24 starter courses, and every lesson is open to guests
+- 29 starter courses, and every lesson is open to guests
 - Games with a pretend terminal for Git, SSH, Gerrit and more
 - Points, levels, streaks and badges
 - Certificates to share, print or check online

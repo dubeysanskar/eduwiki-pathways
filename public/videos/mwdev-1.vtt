@@ -1,0 +1,68 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:01.996
+I want to fix a MediaWiki
+
+00:00:01.996 --> 00:00:02.333
+bug.
+
+00:00:02.333 --> 00:00:03.736
+Where do I test it?
+
+00:00:04.016 --> 00:00:05.758
+On your own computer, with your
+
+00:00:05.758 --> 00:00:06.674
+own little wiki.
+
+00:00:07.704 --> 00:00:09.637
+You need PHP 8.3 or newer.
+
+00:00:09.637 --> 00:00:10.985
+Check your version.
+
+00:00:11.265 --> 00:00:12.959
+You also need Composer two.
+
+00:00:13.989 --> 00:00:14.989
+Clone MediaWiki.
+
+00:00:14.989 --> 00:00:16.619
+This takes a few minutes.
+
+00:00:16.899 --> 00:00:18.597
+Then clone the Vector skin, so
+
+00:00:18.597 --> 00:00:19.837
+your wiki looks right.
+
+00:00:20.867 --> 00:00:21.902
+Go into the folder.
+
+00:00:22.182 --> 00:00:24.557
+Let Composer get what MediaWiki needs.
+
+00:00:24.837 --> 00:00:26.811
+Install it with a small database.
+
+00:00:27.091 --> 00:00:28.941
+And start the server.
+
+00:00:28.941 --> 00:00:30.576
+Open localhost:4000.
+
+00:00:30.856 --> 00:00:32.374
+My own wiki is running!
+
+00:00:33.404 --> 00:00:35.206
+This wiki is only for testing.
+
+00:00:35.206 --> 00:00:37.155
+Its admin password is well known,
+
+00:00:37.155 --> 00:00:38.567
+so never put it on the
+
+00:00:38.567 --> 00:00:39.103
+internet.
+

@@ -141,3 +141,35 @@ Object.assign(FILMS, {
     { type: 'term', cmds: [['git checkout -b work/kavi/fix-typo', []], ['git commit -am "Fix typo in README"', []], ['git push origin work/kavi/fix-typo', ['To create a merge request, visit: ...']]], lines: [['M', 'Use this branch name. Work, your user name, and the topic.'], ['M', 'Commit your change.'], ['M', 'Push it. GitLab prints a link to make the merge request.']] },
     { type: 'talk', head: 'Now you try', lines: [['K', 'I can do all three now!'], ['M', 'Then try the practice game. Nothing can break there.']] } ]),
 });
+Object.assign(FILMS, {
+  'cite-1': T('#3366cc', [
+    { type: 'talk', head: 'Cite like a pro', lines: [['K', 'I added a great fact, and someone removed it!'], ['M', 'Did you add a source?'], ['K', 'Um, no.']] },
+    { type: 'check', lines: [['M', 'Readers must be able to check each fact. So find a source, open it, and make sure it really says that.']] },
+    { type: 'points', head: 'Good sources', items: ['Published by someone independent', 'Known for checking facts', 'Says exactly what you wrote'], lines: [['M', 'A good source is independent, is known for checking facts, and says exactly what you wrote.']] },
+    { type: 'steps', head: 'Add the citation', items: ['Click after the fact', 'Press Cite', 'Paste the link', 'Check and insert'], lines: [['M', 'Click right after the fact. Press Cite. Paste the link. Then check the details, and insert it.'], ['K', 'It fills in the title by itself!'], ['M', 'Yes, but always check it. It can be wrong.']] },
+    { type: 'talk', head: 'Use it again', lines: [['K', 'Can I use the same source twice?'], ['M', 'Yes. Choose re-use, so the list stays short.']] } ]),
+  'trans-1': T('#14866d', [
+    { type: 'talk', head: 'Translate Wikipedia', lines: [['K', 'My language has so few articles. Can I translate some?'], ['M', 'Yes! There is a tool made for that.']] },
+    { type: 'steps', head: 'Start a translation', items: ['Log in', 'Open Content Translation', 'Pick an article', 'Translate part by part'], lines: [['M', 'Log in, and open Content Translation. Pick an article. Then translate it, part by part, next to the original.']] },
+    { type: 'chat', msgs: [['K', 'The machine did it. Can I publish now?'], ['M', 'Read every line first, and fix it.']], lines: [['K', 'The machine did it. Can I publish now?'], ['M', 'Not yet. Read every line first, and fix it. A person must make it sound natural.']] },
+    { type: 'points', head: 'Before you publish', items: ['Check the facts and sources', 'Make it sound natural', 'Read your wiki’s rules'], lines: [['M', 'Check the facts and the sources. Make it sound natural. And read the rules of your own wiki.']] },
+    { type: 'talk', head: 'Rules can differ', lines: [['M', 'On English Wikipedia, you need thirty days and five hundred edits to publish with this tool.'], ['K', 'Good to know before I start.']] } ]),
+  'phone-1': T('#3366cc', [
+    { type: 'talk', head: 'Edit on your phone', lines: [['K', 'I do not have a laptop. Can I still help Wikipedia?'], ['M', 'Of course. Your phone is enough.']] },
+    { type: 'steps', head: 'Your first phone edit', items: ['Open an article', 'Tap the pencil', 'Fix a mistake', 'Say why and publish'], lines: [['M', 'Open an article. Tap the pencil. Fix a small mistake. Then say why, and publish.']] },
+    { type: 'trio', icons: ['Aa', 'img', 'tag'], items: [['Descriptions', 'short facts'], ['Captions', 'for pictures'], ['Tags', 'what is shown']], lines: [['M', 'The Android app also has suggested edits. You can add short descriptions, captions and image tags.'], ['K', 'I can do that on the bus!']] },
+    { type: 'points', head: 'Stay safe', items: ['Start small', 'Read before you publish', 'Protect your privacy'], lines: [['M', 'Start small. Read before you publish. And remember, every edit is public, so protect your privacy.']] },
+    { type: 'talk', head: 'Now try one', lines: [['K', 'I fixed a spelling mistake. My first edit!'], ['M', 'Well done. Try another one tomorrow.']] } ]),
+  'mwdev-1': T('#b32424', [
+    { type: 'talk', head: 'MediaWiki on your computer', lines: [['K', 'I want to fix a MediaWiki bug. Where do I test it?'], ['M', 'On your own computer, with your own little wiki.']] },
+    { type: 'term', cmds: [['php -v', ['PHP 8.x']], ['composer --version', ['Composer version 2.x']]], lines: [['M', 'You need P.H.P. eight point three or newer. Check your version.'], ['M', 'You also need Composer two.']] },
+    { type: 'term', cmds: [['git clone https://gerrit.wikimedia.org/r/mediawiki/core.git mediawiki', ["Cloning into 'mediawiki'..."]], ['git clone https://gerrit.wikimedia.org/r/mediawiki/skins/Vector.git mediawiki/skins/Vector', []]], lines: [['M', 'Clone MediaWiki. This takes a few minutes.'], ['M', 'Then clone the Vector skin, so your wiki looks right.']] },
+    { type: 'term', cmds: [['cd mediawiki', []], ['composer update', []], ['composer mw-install:sqlite', ['MediaWiki has been installed']], ['composer serve', ['http://localhost:4000']]], lines: [['M', 'Go into the folder.'], ['M', 'Let Composer get what MediaWiki needs.'], ['M', 'Install it with a small database.'], ['M', 'And start the server. Open local host, four thousand.'], ['K', 'My own wiki is running!']] },
+    { type: 'points', head: 'Keep it at home', items: ['It is only for testing', 'The admin password is well known', 'Never put it on the internet'], lines: [['M', 'This wiki is only for testing. Its admin password is well known, so never put it on the internet.']] } ]),
+  'edita-1': T('#14866d', [
+    { type: 'talk', head: 'Run an edit-a-thon', lines: [['K', 'I want to bring people together to edit. How do I start?'], ['M', 'With one clear goal, and a small group.']] },
+    { type: 'points', head: 'Plan it', items: ['Choose a topic and a goal', 'Make a list of articles', 'Book a place with good internet'], lines: [['M', 'Choose a topic and a goal. Make a list of articles to work on. And book a place with good internet.']] },
+    { type: 'steps', head: 'Let people join', items: ['Make an event page', 'Turn on registration', 'Share the link', 'Thank people'], lines: [['M', 'Make an event page on a wiki that has the event tools. Turn on registration. Share the link. And afterwards, thank people.']] },
+    { type: 'chat', msgs: [['K', 'What if someone gets stuck?'], ['M', 'Have helpers, and start with easy tasks.']], lines: [['K', 'What if someone gets stuck?'], ['M', 'Have helpers, and start with easy tasks. Ask people to make accounts before the day.']] },
+    { type: 'talk', head: 'After the event', lines: [['K', 'How do I know it went well?'], ['M', 'Look at what got better, and who comes back.']] } ]),
+});

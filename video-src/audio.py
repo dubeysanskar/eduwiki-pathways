@@ -19,9 +19,9 @@ for i,s in enumerate(F['scenes']):
     elif s.get('lines'):
         c=t+(.2 if i==0 else .4);caps=[];LN=[]
         for j,(who,txt) in enumerate(s['lines']):
-            p=f'{tmp}/{name}_{i}_{j}.aiff';subprocess.run(['say','-v',{'M':'Samantha','K':'Rishi'}[who],'-r','172',  '-o',p,txt.replace('S.S.H.','S S H').replace('E.D.','E D').replace('I.D.','I D')],check=True);v=load(p);L=len(v)/SR;V.append((c,v))
+            p=f'{tmp}/{name}_{i}_{j}.aiff';subprocess.run(['say','-v',{'M':'Samantha','K':'Rishi'}[who],'-r','172',  '-o',p,txt.replace('S.S.H.','S S H').replace('E.D.','E D').replace('I.D.','I D').replace('P.H.P.','P H P')],check=True);v=load(p);L=len(v)/SR;V.append((c,v))
             fr=int(SR/30);e=np.array([np.sqrt(np.mean(v[k*fr:(k+1)*fr]**2)) if len(v[k*fr:(k+1)*fr]) else 0 for k in range(int(L*30)+1)]);e=e/(np.percentile(e,95)+1e-9);e=np.clip(np.convolve(e,[.25,.5,.25],'same'),0,1)
-            show=txt.replace('S.S.H.','SSH').replace('E.D. two five five one nine','ed25519').replace('I.D.','ID')
+            show=txt.replace('S.S.H.','SSH').replace('E.D. two five five one nine','ed25519').replace('I.D.','ID').replace('P.H.P. eight point three','PHP 8.3').replace('local host, four thousand','localhost:4000')
             LN.append(dict(who=who,text=show,a=c,b=c+L,env=[round(float(x),2) for x in e]))
             w=show.split();cur=[];tot=sum(len(x)+2 for x in w);pos=0;st=0
             for k,x in enumerate(w):

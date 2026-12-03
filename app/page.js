@@ -19,7 +19,7 @@ import { colorOf, LEVELS, TOPICS } from '@/lib/topics';
 
 const FEATURED = ['start-editing-wikipedia', 'teach-with-wikipedia', 'share-media-on-commons', 'git-and-gerrit', 'wikidata-first-steps', 'road-to-wiki-cohort-2'];
 const TRENDING = [['wikipedia-in-the-age-of-ai', 'ai-wikipedia'], ['wikidata-for-ai', 'wikidata-ai'], ['wikifunctions-and-abstract-wikipedia', 'wikifunctions'], ['spot-misinformation', 'spot-misinformation'], ['photograph-your-world', 'wiki-loves-photos']];
-const TECH = ['git-from-zero', 'ssh-keys-step-by-step', 'phabricator-step-by-step', 'gerrit-first-push', 'gerrit-reviews', 'github-and-gitlab'];
+const TECH = ['git-from-zero', 'ssh-keys-step-by-step', 'phabricator-step-by-step', 'gerrit-first-push', 'gerrit-reviews', 'github-and-gitlab', 'mediawiki-on-your-computer'];
 const FAQ = [
   ['Is it free?', 'Yes. Every course and certificate is free.'],
   ['Do I need a Wikipedia account?', 'No. You can watch every lesson and play every game without one. Sign in to save points, rate courses and earn certificates. We never see your password and cannot edit for you.'],
@@ -44,7 +44,7 @@ export default async function Home() {
 
       <section className="h-map"><div className="wrap"><div className="head"><h2 className="big-h">Where do you want to go?</h2><p>Three lines, {Object.keys(TOPICS).length} stops. Choose any stop to see its courses.</p></div><Network courses={courses} /></div></section>
 
-      <section className="h-tech"><div className="wrap"><div className="duo" aria-hidden="true"><Guide who="kavi" mood="talk" /><Guide who="mira" mood="talk late" flip /></div><div><h2 className="big-h">Code with Mira and Kavi</h2><p className="sub">From your first Git command to a merged patch. Six courses, each with films and a game.</p><ol className="steps6">{TECH.map((s) => courses.find((c) => c.slug === s)).filter(Boolean).map((c) => <li key={c.id}><Link href={`/courses/${c.slug}`}>{c.title}</Link></li>)}</ol><Link className="btn big sun" href="/play">Play the games</Link></div></div></section>
+      <section className="h-tech"><div className="wrap"><div className="duo" aria-hidden="true"><Guide who="kavi" mood="talk" /><Guide who="mira" mood="talk late" flip /></div><div><h2 className="big-h">Code with Mira and Kavi</h2><p className="sub">From your first Git command to a merged patch. Seven courses, each with films and a game.</p><ol className="steps6">{TECH.map((s) => courses.find((c) => c.slug === s)).filter(Boolean).map((c) => <li key={c.id}><Link href={`/courses/${c.slug}`}>{c.title}</Link></li>)}</ol><Link className="btn big sun" href="/play">Play the games</Link></div></div></section>
 
       <section className="h-plan"><div className="wrap"><h2 className="big-h">Plan your route</h2><p className="sub">Two answers, and you get a plan made from real courses.</p><Planner courses={courses.map((c) => ({ slug: c.slug, title: c.title, seconds: c.seconds, lessons: c.lesson_count, color: colorOf(c.topic), topic: TOPICS[c.topic]?.name }))} /></div></section>
 

@@ -4,11 +4,11 @@ import Link from 'next/link';
 
 const WHO = [['student', 'a student'], ['teacher', 'a teacher'], ['developer', 'a developer'], ['organiser', 'an event organiser'], ['curious', 'just curious']];
 const PLAN = {
-  student: ['start-editing-wikipedia', 'share-media-on-commons', 'wikidata-first-steps', 'proofread-on-wikisource'],
+  student: ['start-editing-wikipedia', 'cite-sources', 'edit-on-your-phone', 'share-media-on-commons', 'wikidata-first-steps', 'proofread-on-wikisource'],
   teacher: ['teach-with-wikipedia', 'start-editing-wikipedia', 'safe-and-inclusive-wikis', 'share-media-on-commons'],
-  developer: ['git-from-zero', 'ssh-keys-step-by-step', 'phabricator-step-by-step', 'gerrit-first-push', 'gerrit-reviews', 'github-and-gitlab', 'build-wikimedia-tools', 'road-to-wiki-cohort-1', 'road-to-wiki-cohort-2'],
-  organiser: ['run-wiki-programs', 'safe-and-inclusive-wikis', 'start-editing-wikipedia', 'teach-with-wikipedia'],
-  curious: ['start-editing-wikipedia', 'wikidata-first-steps', 'proofread-on-wikisource', 'build-wikimedia-tools'],
+  developer: ['git-from-zero', 'ssh-keys-step-by-step', 'phabricator-step-by-step', 'gerrit-first-push', 'gerrit-reviews', 'github-and-gitlab', 'mediawiki-on-your-computer', 'build-wikimedia-tools', 'road-to-wiki-cohort-1', 'road-to-wiki-cohort-2'],
+  organiser: ['run-an-edit-a-thon', 'run-wiki-programs', 'safe-and-inclusive-wikis', 'start-editing-wikipedia', 'teach-with-wikipedia'],
+  curious: ['start-editing-wikipedia', 'translate-wikipedia', 'wikidata-first-steps', 'proofread-on-wikisource', 'build-wikimedia-tools'],
 };
 const TIME = [[1, '1 hour'], [3, '3 hours'], [6, '6 hours'], [15, 'all my time']];
 const fmt = (s) => { const m = Math.round(s / 60), h = Math.floor(m / 60); return h ? `${h} h ${m % 60} min` : `${m} min`; };

@@ -2,6 +2,11 @@
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Added
+- Five courses, with films and games: citing sources, translating, editing on a phone, running MediaWiki and edit-a-thons.
+
 ## [0.1.0] - 2026-12-03
 
 ### Added
