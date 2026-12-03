@@ -54,4 +54,4 @@ The narrated films are not in this repository yet. Without them those lessons sh
 Read [CONTRIBUTING.md](CONTRIBUTING.md). Report security problems as described in [SECURITY.md](SECURITY.md). The [plan](docs/PLAN.md) lists what comes next.
 
 ## Licence
-Code: [MIT](LICENSE), by Sanskar Dubey. Other people's work is listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Code: [MIT](LICENSE), by Sanskar Dubey. The finished films are © Sanskar Dubey and are not under MIT. Other people's work is listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

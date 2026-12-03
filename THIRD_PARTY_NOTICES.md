@@ -1,4 +1,9 @@
-# Third-party work
+# Film rights and third-party work
+
+## Films
+The finished films and their cover images in `public/videos` are © 2026 Sanskar Dubey ([User:Sanskardubeydev](https://meta.wikimedia.org/wiki/User:Sanskardubeydev)). They are **not** under the MIT licence. Please ask before you reuse them. Wikimedia pages shown inside them keep their own free licences, listed below.
+
+## Third-party work
 
 - **YouTube videos** belong to their creators. They are linked and credited in each lesson, and are not stored here.
 - **Fonts:** Overpass and Newsreader, SIL Open Font License 1.1.
