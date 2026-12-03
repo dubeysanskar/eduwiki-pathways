@@ -1,0 +1,68 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:01.854
+I want to fix a project
+
+00:00:01.854 --> 00:00:03.783
+on GitHub, but I cannot push
+
+00:00:03.783 --> 00:00:04.279
+to it.
+
+00:00:04.559 --> 00:00:05.958
+Then make your own copy.
+
+00:00:05.958 --> 00:00:07.171
+It is called a fork.
+
+00:00:08.201 --> 00:00:09.719
+Press Fork, and you get a
+
+00:00:09.719 --> 00:00:10.905
+copy you can change.
+
+00:00:11.185 --> 00:00:12.386
+Fix it on a branch.
+
+00:00:12.386 --> 00:00:13.972
+Then ask the owner to pull
+
+00:00:13.972 --> 00:00:14.885
+your change in.
+
+00:00:14.885 --> 00:00:16.278
+That is a pull request.
+
+00:00:17.308 --> 00:00:18.928
+Clone your fork, and make a
+
+00:00:18.928 --> 00:00:19.357
+branch.
+
+00:00:19.637 --> 00:00:21.408
+Change the file, and commit it.
+
+00:00:21.688 --> 00:00:22.599
+Push the branch.
+
+00:00:22.599 --> 00:00:24.101
+Then open the link to make
+
+00:00:24.101 --> 00:00:25.057
+the pull request.
+
+00:00:26.087 --> 00:00:28.475
+Before you push, read the changes
+
+00:00:28.475 --> 00:00:29.251
+once more.
+
+00:00:29.251 --> 00:00:30.206
+No passwords.
+
+00:00:30.206 --> 00:00:30.863
+No keys.
+
+00:00:30.863 --> 00:00:32.056
+Small and clear.
+

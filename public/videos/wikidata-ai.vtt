@@ -1,0 +1,68 @@
+WEBVTT
+
+00:00:00.180 --> 00:00:02.161
+AI can sound sure, even when it
+
+00:00:02.161 --> 00:00:04.598
+is wrong. Wikidata can give it facts to
+
+00:00:04.598 --> 00:00:05.208
+stand on.
+
+00:00:05.968 --> 00:00:09.255
+Wikidata stores facts as small statements. This item is
+
+00:00:09.255 --> 00:00:11.885
+the writer Douglas Adams. Each statement has
+
+00:00:11.885 --> 00:00:13.402
+a property, and a value.
+
+00:00:14.162 --> 00:00:16.715
+A normal search matches words. But people ask
+
+00:00:16.715 --> 00:00:18.937
+in many different ways. A vector search
+
+00:00:18.937 --> 00:00:20.498
+tries to match the meaning.
+
+00:00:21.258 --> 00:00:23.540
+Each item becomes a long list of numbers.
+
+00:00:23.540 --> 00:00:26.142
+Items with a similar meaning sit close together,
+
+00:00:26.142 --> 00:00:27.557
+like neighbours on a map.
+
+00:00:28.317 --> 00:00:31.141
+The Wikidata Vector Database is open to everyone.
+
+00:00:31.141 --> 00:00:33.574
+It is part of a project that launched in
+
+00:00:33.574 --> 00:00:35.181
+October, twenty twenty five.
+
+00:00:35.941 --> 00:00:38.838
+Want to connect an AI assistant? The Wikidata MCP
+
+00:00:38.838 --> 00:00:41.440
+gives it tools to search and query Wikidata.
+
+00:00:42.200 --> 00:00:44.592
+Keep three good habits. Fetch fresh data
+
+00:00:44.592 --> 00:00:46.735
+from Wikidata. Show the item number.
+
+00:00:46.735 --> 00:00:48.678
+And let people check the source.
+
+00:00:49.438 --> 00:00:51.493
+Facts first. Words second. Now,
+
+00:00:51.493 --> 00:00:53.549
+watch the people who built it.
+

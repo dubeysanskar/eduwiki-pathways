@@ -1,0 +1,65 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:01.644
+I opened the terminal.
+
+00:00:01.644 --> 00:00:03.248
+It is just a black box.
+
+00:00:03.528 --> 00:00:04.429
+Do not worry.
+
+00:00:04.429 --> 00:00:06.179
+You type a line, and press
+
+00:00:06.179 --> 00:00:06.603
+enter.
+
+00:00:06.603 --> 00:00:07.451
+That is all.
+
+00:00:08.481 --> 00:00:10.565
+First, ask if Git is there.
+
+00:00:10.565 --> 00:00:13.140
+Type git, space, dash dash version.
+
+00:00:13.420 --> 00:00:15.435
+It answered with a number, so
+
+00:00:15.435 --> 00:00:16.555
+it is installed.
+
+00:00:17.585 --> 00:00:19.386
+Next, tell Git your name.
+
+00:00:19.666 --> 00:00:20.626
+Then your email.
+
+00:00:20.626 --> 00:00:22.548
+Careful, both are public in every
+
+00:00:22.548 --> 00:00:23.557
+commit you share.
+
+00:00:24.587 --> 00:00:25.970
+How do I know it worked?
+
+00:00:26.250 --> 00:00:27.899
+Ask Git to list its settings.
+
+00:00:27.899 --> 00:00:28.724
+There you are!
+
+00:00:29.754 --> 00:00:31.148
+Git is installed.
+
+00:00:31.148 --> 00:00:32.477
+My name is set.
+
+00:00:32.477 --> 00:00:33.871
+My email is set.
+
+00:00:33.871 --> 00:00:35.067
+That was easy!
+

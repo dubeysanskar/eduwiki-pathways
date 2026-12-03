@@ -1,0 +1,77 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:01.643
+Ready to make your own key?
+
+00:00:01.923 --> 00:00:02.381
+Ready!
+
+00:00:03.411 --> 00:00:06.083
+Run SSH keygen, with the type
+
+00:00:06.083 --> 00:00:06.826
+ed25519.
+
+00:00:06.826 --> 00:00:09.053
+Then choose a passphrase.
+
+00:00:09.333 --> 00:00:10.920
+I cannot see what I type.
+
+00:00:11.200 --> 00:00:12.027
+That is normal.
+
+00:00:12.027 --> 00:00:13.334
+It is hidden on purpose.
+
+00:00:14.364 --> 00:00:15.970
+Now show the public key.
+
+00:00:15.970 --> 00:00:17.683
+Its file name ends in dot
+
+00:00:17.683 --> 00:00:18.004
+pub.
+
+00:00:18.004 --> 00:00:19.931
+Copy that line, and only that
+
+00:00:19.931 --> 00:00:20.252
+one.
+
+00:00:21.282 --> 00:00:23.550
+In Gerrit, click your name, then
+
+00:00:23.550 --> 00:00:25.236
+Settings, then SSH Keys.
+
+00:00:25.236 --> 00:00:27.213
+Paste the line, and add it.
+
+00:00:28.243 --> 00:00:28.798
+Test it.
+
+00:00:28.798 --> 00:00:30.616
+Use your own shell user name.
+
+00:00:30.616 --> 00:00:32.938
+The first time, compare the fingerprint
+
+00:00:32.938 --> 00:00:34.351
+with the official page.
+
+00:00:34.631 --> 00:00:35.866
+Welcome to Gerrit!
+
+00:00:35.866 --> 00:00:36.933
+Then it closed.
+
+00:00:36.933 --> 00:00:38.168
+Is that an error?
+
+00:00:38.448 --> 00:00:38.732
+No.
+
+00:00:38.732 --> 00:00:40.151
+That means it works.
+

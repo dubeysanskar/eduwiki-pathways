@@ -1,0 +1,56 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:02.161
+Is GitLab the same as GitHub?
+
+00:00:02.441 --> 00:00:03.745
+They are like cousins.
+
+00:00:03.745 --> 00:00:05.725
+Wikimedia runs its own GitLab, and
+
+00:00:05.725 --> 00:00:07.030
+many tools live there.
+
+00:00:08.060 --> 00:00:10.082
+On Gerrit you send a change.
+
+00:00:10.082 --> 00:00:11.931
+On GitHub, a pull request.
+
+00:00:11.931 --> 00:00:13.838
+On GitLab, a merge request.
+
+00:00:13.838 --> 00:00:15.398
+The idea is the same.
+
+00:00:16.428 --> 00:00:17.864
+Use this branch name.
+
+00:00:17.864 --> 00:00:19.852
+Work, your user name, and the
+
+00:00:19.852 --> 00:00:20.293
+topic.
+
+00:00:20.573 --> 00:00:21.526
+Commit your change.
+
+00:00:21.806 --> 00:00:22.314
+Push it.
+
+00:00:22.314 --> 00:00:23.930
+GitLab prints a link to make
+
+00:00:23.930 --> 00:00:24.946
+the merge request.
+
+00:00:25.976 --> 00:00:27.498
+I can do all three now!
+
+00:00:27.778 --> 00:00:29.315
+Then try the practice game.
+
+00:00:29.315 --> 00:00:30.666
+Nothing can break there.
+

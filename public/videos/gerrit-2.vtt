@@ -1,0 +1,83 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:01.225
+I am nervous.
+
+00:00:01.225 --> 00:00:03.155
+What if I break Wikipedia?
+
+00:00:03.435 --> 00:00:04.214
+You cannot.
+
+00:00:04.214 --> 00:00:06.104
+We use the sandbox, a place
+
+00:00:06.104 --> 00:00:07.328
+made for practice.
+
+00:00:08.358 --> 00:00:10.264
+Copy the project to your computer.
+
+00:00:10.264 --> 00:00:11.566
+This is called cloning.
+
+00:00:11.846 --> 00:00:12.880
+Go into the folder.
+
+00:00:13.160 --> 00:00:14.997
+Then run git review, dash s,
+
+00:00:14.997 --> 00:00:16.151
+to set things up.
+
+00:00:17.181 --> 00:00:18.848
+Make a branch for your change.
+
+00:00:18.848 --> 00:00:20.246
+Now edit a file and save
+
+00:00:20.246 --> 00:00:20.471
+it.
+
+00:00:20.751 --> 00:00:22.505
+Git diff shows what you changed.
+
+00:00:22.505 --> 00:00:23.855
+A plus sign means a new
+
+00:00:23.855 --> 00:00:24.170
+line.
+
+00:00:25.200 --> 00:00:26.024
+Add the file.
+
+00:00:26.024 --> 00:00:28.107
+Then commit, and write your message.
+
+00:00:28.387 --> 00:00:29.577
+Now the big moment.
+
+00:00:29.577 --> 00:00:30.519
+Run git review.
+
+00:00:30.799 --> 00:00:31.364
+Success!
+
+00:00:31.364 --> 00:00:32.947
+I can see my patch in
+
+00:00:32.947 --> 00:00:33.455
+Gerrit!
+
+00:00:34.485 --> 00:00:35.037
+Clone.
+
+00:00:35.037 --> 00:00:35.658
+Branch.
+
+00:00:35.658 --> 00:00:37.175
+Change and commit.
+
+00:00:37.175 --> 00:00:38.141
+Git review!
+

@@ -1,0 +1,77 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:02.610
+Mira, I keep saving files called
+
+00:00:02.610 --> 00:00:05.205
+final, final two, and really final.
+
+00:00:05.485 --> 00:00:05.770
+Ha!
+
+00:00:05.770 --> 00:00:07.597
+Every coder has done that.
+
+00:00:07.597 --> 00:00:08.567
+Git fixes it.
+
+00:00:09.597 --> 00:00:11.254
+Git takes a snapshot of your
+
+00:00:11.254 --> 00:00:12.627
+work each time you ask.
+
+00:00:12.627 --> 00:00:14.474
+One snapshot is called a commit.
+
+00:00:14.754 --> 00:00:16.539
+So I can always go back?
+
+00:00:16.819 --> 00:00:17.113
+Yes.
+
+00:00:17.113 --> 00:00:18.732
+Every stop on this line is
+
+00:00:18.732 --> 00:00:20.350
+a place you can return to.
+
+00:00:21.380 --> 00:00:23.003
+You can also make a branch.
+
+00:00:23.003 --> 00:00:24.578
+It is your own side track.
+
+00:00:24.858 --> 00:00:26.562
+So I can try things, and
+
+00:00:26.562 --> 00:00:28.265
+the main line stays safe?
+
+00:00:28.545 --> 00:00:29.231
+Exactly.
+
+00:00:30.261 --> 00:00:31.300
+Let me repeat.
+
+00:00:31.300 --> 00:00:32.974
+A commit is a snapshot.
+
+00:00:32.974 --> 00:00:34.880
+A branch is my side track.
+
+00:00:34.880 --> 00:00:36.727
+And push means send it to
+
+00:00:36.727 --> 00:00:37.420
+a server.
+
+00:00:37.700 --> 00:00:38.225
+Perfect.
+
+00:00:39.255 --> 00:00:40.355
+Now let us set up Git
+
+00:00:40.355 --> 00:00:41.180
+on your computer.
+

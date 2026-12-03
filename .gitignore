@@ -1,0 +1,17 @@
+node_modules
+.next
+.data
+.env*
+!.env.example
+.DS_Store
+AGENTS.md
+CLAUDE.md
+*.log
+next-env.d.ts
+# Films with a macOS voice stay out until the voice question is settled
+public/videos/*.mp4
+!public/videos/hero.mp4
+video-src/shots
+video-src/fonts
+video-src/node_modules
+video-src/__pycache__

@@ -1,0 +1,68 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:01.262
+I found a bug!
+
+00:00:01.262 --> 00:00:03.107
+I will just write, it does
+
+00:00:03.107 --> 00:00:03.778
+not work.
+
+00:00:04.058 --> 00:00:04.436
+Wait.
+
+00:00:04.436 --> 00:00:05.788
+Nobody can fix that.
+
+00:00:05.788 --> 00:00:07.464
+Let us help them see it.
+
+00:00:08.494 --> 00:00:10.134
+First, search Phabricator.
+
+00:00:10.134 --> 00:00:12.540
+Someone may have reported it already.
+
+00:00:12.820 --> 00:00:14.283
+Then write a short title that
+
+00:00:14.283 --> 00:00:15.137
+says the problem.
+
+00:00:15.417 --> 00:00:16.354
+List the steps.
+
+00:00:16.354 --> 00:00:18.325
+Say what happens, and what should
+
+00:00:18.325 --> 00:00:19.213
+happen instead.
+
+00:00:20.242 --> 00:00:22.030
+To start, log in, click the
+
+00:00:22.030 --> 00:00:24.133
+bookmark button at the top right,
+
+00:00:24.133 --> 00:00:26.289
+and choose, Report a Software Bug.
+
+00:00:27.319 --> 00:00:29.058
+One bug for each task.
+
+00:00:29.058 --> 00:00:29.989
+Clear steps.
+
+00:00:29.989 --> 00:00:31.852
+And never post passwords.
+
+00:00:32.132 --> 00:00:33.779
+And if it is a security
+
+00:00:33.779 --> 00:00:36.415
+problem, choose, Report a Security Issue,
+
+00:00:36.415 --> 00:00:37.788
+so it stays private.
+

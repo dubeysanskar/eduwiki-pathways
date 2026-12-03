@@ -1,0 +1,65 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:01.733
+Where does my code go when
+
+00:00:01.733 --> 00:00:02.942
+I push it to Gerrit?
+
+00:00:03.221 --> 00:00:04.454
+On a little trip.
+
+00:00:04.454 --> 00:00:06.135
+Come, let us ride along.
+
+00:00:07.165 --> 00:00:07.746
+You push.
+
+00:00:07.746 --> 00:00:09.344
+Your patch waits at Gerrit.
+
+00:00:09.344 --> 00:00:10.555
+It is not live yet.
+
+00:00:10.835 --> 00:00:12.290
+A robot runs the tests.
+
+00:00:12.290 --> 00:00:13.947
+Then people read your code.
+
+00:00:14.227 --> 00:00:16.087
+When a maintainer gives plus two,
+
+00:00:16.087 --> 00:00:17.110
+it can be merged.
+
+00:00:18.140 --> 00:00:19.975
+Each patch needs a good message.
+
+00:00:19.975 --> 00:00:21.574
+Start with a verb, and keep
+
+00:00:21.574 --> 00:00:22.797
+the first line short.
+
+00:00:23.077 --> 00:00:24.859
+Add Bug, and the task number.
+
+00:00:24.859 --> 00:00:26.640
+Git review adds the Change ID
+
+00:00:26.640 --> 00:00:27.184
+for you.
+
+00:00:28.214 --> 00:00:29.684
+What if the tests fail?
+
+00:00:29.964 --> 00:00:31.367
+You fix it and send it
+
+00:00:31.367 --> 00:00:31.754
+again.
+
+00:00:31.754 --> 00:00:33.109
+It happens to everyone.
+

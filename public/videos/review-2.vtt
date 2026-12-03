@@ -1,0 +1,68 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:01.394
+I fixed the code.
+
+00:00:01.394 --> 00:00:02.969
+Do I make a new patch?
+
+00:00:03.249 --> 00:00:03.528
+No.
+
+00:00:03.528 --> 00:00:05.202
+You update the same one.
+
+00:00:06.232 --> 00:00:07.010
+Add your fix.
+
+00:00:07.290 --> 00:00:09.162
+Then commit with dash dash amend.
+
+00:00:09.162 --> 00:00:10.706
+Keep the Change ID line as
+
+00:00:10.706 --> 00:00:11.127
+it is.
+
+00:00:11.407 --> 00:00:12.398
+Run git review.
+
+00:00:12.398 --> 00:00:14.119
+Gerrit makes patch set two.
+
+00:00:15.149 --> 00:00:16.739
+The Change ID is like a
+
+00:00:16.739 --> 00:00:17.639
+ticket number.
+
+00:00:17.639 --> 00:00:19.176
+Same number, same patch.
+
+00:00:19.456 --> 00:00:21.309
+If I remove it, Gerrit thinks
+
+00:00:21.309 --> 00:00:22.492
+it is a new trip!
+
+00:00:23.522 --> 00:00:25.358
+What does merge conflict mean?
+
+00:00:25.638 --> 00:00:27.697
+Someone changed the same lines.
+
+00:00:27.697 --> 00:00:29.977
+Fetch the newest code, rebase, fix
+
+00:00:29.977 --> 00:00:32.203
+the marked lines, and push again.
+
+00:00:33.233 --> 00:00:33.907
+It merged!
+
+00:00:34.187 --> 00:00:36.272
+You are a Wikimedia code contributor
+
+00:00:36.272 --> 00:00:36.563
+now.
+

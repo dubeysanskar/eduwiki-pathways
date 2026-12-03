@@ -1,0 +1,71 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:02.253
+Everyone says I need an SSH
+
+00:00:02.253 --> 00:00:02.615
+key.
+
+00:00:02.615 --> 00:00:04.306
+Is it like a password?
+
+00:00:04.586 --> 00:00:05.318
+It is better.
+
+00:00:05.318 --> 00:00:06.524
+Think of a lock and a
+
+00:00:06.524 --> 00:00:06.782
+key.
+
+00:00:07.812 --> 00:00:09.547
+Your computer makes two parts.
+
+00:00:09.547 --> 00:00:11.041
+The public key is like a
+
+00:00:11.041 --> 00:00:11.378
+lock.
+
+00:00:11.378 --> 00:00:12.969
+You may give it to anyone.
+
+00:00:13.249 --> 00:00:14.972
+The private key opens that lock.
+
+00:00:14.972 --> 00:00:16.562
+It never leaves your computer.
+
+00:00:16.842 --> 00:00:18.538
+So the server has my lock,
+
+00:00:18.538 --> 00:00:20.131
+and only I have the key.
+
+00:00:21.161 --> 00:00:22.389
+Remember three rules.
+
+00:00:22.389 --> 00:00:24.061
+Never share the private key.
+
+00:00:24.061 --> 00:00:25.093
+Add a passphrase.
+
+00:00:25.093 --> 00:00:26.518
+And make a new key for
+
+00:00:26.518 --> 00:00:27.354
+each computer.
+
+00:00:28.384 --> 00:00:29.872
+What if I shared it by
+
+00:00:29.872 --> 00:00:30.385
+mistake?
+
+00:00:30.665 --> 00:00:32.220
+Remove it from the server at
+
+00:00:32.220 --> 00:00:33.642
+once, and make a new one.
+
