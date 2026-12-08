@@ -45,7 +45,7 @@ jobs:
     needs: [check, docker]
     if: github.event_name == 'push' && github.repository == 'dubeysanskar/eduwiki-pathways'
     env:
-      GITLAB_REPO: git@gitlab-ssh.wikimedia.org:toolforge-repos/eduwiki-pathways.git
+      GITLAB_REPO: git@gitlab-ssh.wikimedia.org:toolforge-repos/eduwiki-pathways-app.git
     steps:
       - uses: actions/checkout@v4
         with:
