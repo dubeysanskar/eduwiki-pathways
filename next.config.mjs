@@ -18,6 +18,11 @@ export default {
   agentRules: false,
   turbopack: { root: import.meta.dirname },
   serverExternalPackages: ['@libsql/client', 'nodemailer'],
+  // Films kept out of Git are served from VIDEO_DIR (see app/api/media).
+  // Fallback rewrites run only when no file in public/ matches.
+  async rewrites() {
+    return { fallback: [{ source: '/videos/:file(.+\\.mp4)', destination: '/api/media/:file' }] };
+  },
   async headers() {
     return [{
       source: '/:path*',

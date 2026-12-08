@@ -86,7 +86,7 @@ export default function Player({ lesson, youtubeId, file, title, seconds, startW
   return (
     <div>
       <div className="player">
-        {file ? <video ref={frame} onError={() => setProblem('This film is not included in this copy of the site.')} controls preload="metadata" playsInline poster={`/videos/${file}.jpg`} src={`/videos/${file}.mp4`} aria-label={title}><track kind="captions" srcLang="en" label="English" src={`/videos/${file}.vtt`} default /></video> : on ? (
+        {file ? <video ref={frame} onError={() => setProblem('This video could not be loaded. Try again later.')} controls preload="metadata" playsInline poster={`/videos/${file}.jpg`} src={`/videos/${file}.mp4`} aria-label={title}><track kind="captions" srcLang="en" label="English" src={`/videos/${file}.vtt`} default /></video> : on ? (
           <iframe ref={frame} title={title} src={`${YT}/embed/${youtubeId}?enablejsapi=1&rel=0&autoplay=1&playsinline=1&origin=${encodeURIComponent(window.location.origin)}`} allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />
         ) : (
           <div><p><button className="btn" onClick={() => setOn(true)}>▶ Play lesson</button></p><p className="small" style={{ color: '#d4deec', margin: 0 }}>The video loads from YouTube, which will see your IP address.</p></div>
