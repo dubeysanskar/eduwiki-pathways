@@ -55,7 +55,7 @@ The narrated films are not in this repository yet. Without them those lessons sh
 Copy `.env.example` to `.env`, fill it in, and run `docker compose up -d`. Put an HTTPS proxy in front of it. `/api/health` shows whether the site is up.
 
 ### Toolforge
-The `Procfile` starts the site on the Toolforge Build Service. This has not been tried yet. Ask Toolforge first whether YouTube and an outside database are allowed.
+The Toolforge tool is [eduwiki-pathways](https://toolsadmin.wikimedia.org/tools/id/eduwiki-pathways). GitHub is the main repository; after the checks pass on `main`, CI copies the same commits to [gitlab.wikimedia.org/toolforge-repos/eduwiki-pathways](https://gitlab.wikimedia.org/toolforge-repos/eduwiki-pathways), which Toolforge builds from. Open issues and pull requests on GitHub, not GitLab. The `Procfile` starts the site on the Toolforge Build Service. This has not been tried yet. Ask Toolforge first whether YouTube and an outside database are allowed.
 
 ## Help out
 Read [CONTRIBUTING.md](CONTRIBUTING.md). Report security problems as described in [SECURITY.md](SECURITY.md). The [plan](docs/PLAN.md) lists what comes next.
