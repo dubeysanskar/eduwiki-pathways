@@ -28,6 +28,6 @@
   "description": "Learn Wikimedia skills with short videos, games and mentors",
   "devDependencies": {
     "eslint": "^9.39.5",
-    "eslint-config-next": "^16.5.0"
+    "eslint-config-next": "^16.5.1"
   }
 }
